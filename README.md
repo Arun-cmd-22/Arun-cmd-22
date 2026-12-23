@@ -7,8 +7,9 @@
 
 <br />
 
-<!-- ==================== 🧑‍💻 INTRO + CODING GIF ==================== -->
-<img align="right" width="290" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Coding" />
+<!-- ==================== 🧑‍💻 INTRO + REALISTIC DARK CODING PHOTO ==================== -->
+<!-- To host locally in your repo, upload assets/developer-setup.jpg and replace src with ./assets/developer-setup.jpg -->
+<img align="right" width="320" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=85" alt="Dark Developer Coding Setup" />
 
 - 👨‍💻 Building clean full-stack web apps &amp; local AI tools.
 - 💻 Focused on **Python · FastAPI · Next.js 16 · TypeScript**.
@@ -18,16 +19,19 @@
 
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=Arun-cmd-22&style=flat-square&color=3fb950&label=visitors" alt="Visitors" />
-<img src="https://img.shields.io/github/followers/Arun-cmd-22?style=flat-square&color=58a6ff&label=followers" alt="Followers" />
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Arun-cmd-22&style=flat-square&color=3fb950&label=visitors" alt="Visitors" />
+  <img src="https://img.shields.io/github/followers/Arun-cmd-22?style=flat-square&color=58a6ff&label=followers" alt="Followers" />
+</p>
 
 <!-- Uncomment and fill in your links when ready:
-<br /><br />
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://instagram.com/your-handle"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://your-website.com"><img src="https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://wa.me/YOURNUMBER"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<p>
+  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://instagram.com/your-handle"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://your-website.com"><img src="https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://wa.me/YOURNUMBER"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+</p>
 -->
 
 <br clear="right" />
